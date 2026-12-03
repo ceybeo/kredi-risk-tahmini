@@ -1,0 +1,5 @@
+Model,en_iyi_parametre,CV_egitim_F1,CV_dogrulama_F1
+Lojistik Regresyon,{'C': 10},0.641,0.641
+Karar Ağacı,"{'max_depth': 8, 'min_samples_leaf': 1}",0.799,0.779
+Random Forest,"{'max_depth': 20, 'min_samples_leaf': 1}",0.998,0.81
+Gradient Boosting,"{'learning_rate': 0.05, 'max_depth': None, 'max_iter': 300}",0.851,0.829

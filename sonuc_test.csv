@@ -1,0 +1,5 @@
+Model,accuracy,precision,recall,f1,roc_auc,train_f1
+Lojistik Regresyon,0.821,0.566,0.779,0.656,0.876,0.641
+Karar Ağacı,0.918,0.874,0.731,0.796,0.907,0.8
+Random Forest,0.932,0.925,0.751,0.829,0.936,0.995
+Gradient Boosting,0.94,0.98,0.738,0.842,0.948,0.848
